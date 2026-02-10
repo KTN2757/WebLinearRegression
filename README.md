@@ -10,3 +10,5 @@ After the model is trained, values of parameters (weight and bias), the regressi
 Users can feel free to tune the hyperparameters to get their desired result.
 Users can also predict the label by enter a feature after the model is trained.
 Note that this website is designed for datasets having one label and one feature only. 
+
+Prone to sql injection and allat btw
